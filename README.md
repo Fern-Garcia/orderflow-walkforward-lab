@@ -58,3 +58,5 @@ Outputs calibrated parameter sets and full IS/OOS metrics to `results/summary_wa
 
 ## License
 Licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)** (`Copyright (c) 2026 Fernando Garcia`). Free for personal, educational, and technical evaluation use; commercial use, monetization, or resale is strictly prohibited without prior written permission.
+
+For commercial licensing, custom integration, or consulting inquiries, contact **Fernando Garcia** via GitHub: [@Fern-Garcia](https://github.com/Fern-Garcia) (open an issue in this repository).
