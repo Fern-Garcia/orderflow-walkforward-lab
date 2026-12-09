@@ -1,0 +1,279 @@
+{
+  "generated_iso": "2026-12-08 17:04:06",
+  "methodology": "60d 5m bars | 24-bin rolling VP (zero look-ahead) + HVN + Diagonal Imbalance + Absorption Bubbles + TP1(1.2R->BE)/TP2",
+  "by_ticker": {
+    "QQQ": {
+      "ticker": "QQQ",
+      "yf_symbol": "QQQ",
+      "bars_5m": 4581,
+      "best_params": {
+        "vp_lookback": 96,
+        "hvn_pct": 72,
+        "imb_ratio": 2.8,
+        "use_ema_filter": true,
+        "abs_vol_mult": 1.55,
+        "wick_min": 0.42,
+        "rr_tp2": 3.2,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 84,
+        "wr": 57.1,
+        "pf": 1.767,
+        "exp_r": 0.316,
+        "tot_r": 26.54,
+        "dd_r": 6.73
+      },
+      "train_60pct": {
+        "n_trades": 50,
+        "wr": 50.0,
+        "pf": 1.317,
+        "exp_r": 0.153,
+        "tot_r": 7.63,
+        "dd_r": 6.73
+      },
+      "oos_40pct": {
+        "n_trades": 34,
+        "wr": 67.6,
+        "pf": 2.798,
+        "exp_r": 0.556,
+        "tot_r": 18.91,
+        "dd_r": 2.08
+      }
+    },
+    "NAS100": {
+      "ticker": "NAS100",
+      "yf_symbol": "NQ=F",
+      "bars_5m": 13450,
+      "best_params": {
+        "vp_lookback": 144,
+        "hvn_pct": 72,
+        "imb_ratio": 2.8,
+        "use_ema_filter": false,
+        "abs_vol_mult": 1.85,
+        "wick_min": 0.32,
+        "rr_tp2": 2.6,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 312,
+        "wr": 52.6,
+        "pf": 1.257,
+        "exp_r": 0.127,
+        "tot_r": 39.49,
+        "dd_r": 9.76
+      },
+      "train_60pct": {
+        "n_trades": 178,
+        "wr": 51.7,
+        "pf": 1.195,
+        "exp_r": 0.098,
+        "tot_r": 17.4,
+        "dd_r": 9.76
+      },
+      "oos_40pct": {
+        "n_trades": 134,
+        "wr": 53.7,
+        "pf": 1.344,
+        "exp_r": 0.165,
+        "tot_r": 22.09,
+        "dd_r": 8.32
+      }
+    },
+    "XAUUSD": {
+      "ticker": "XAUUSD",
+      "yf_symbol": "GC=F",
+      "bars_5m": 13491,
+      "best_params": {
+        "vp_lookback": 144,
+        "hvn_pct": 80,
+        "imb_ratio": 2.2,
+        "use_ema_filter": true,
+        "abs_vol_mult": 1.55,
+        "wick_min": 0.32,
+        "rr_tp2": 2.6,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 168,
+        "wr": 50.6,
+        "pf": 1.09,
+        "exp_r": 0.045,
+        "tot_r": 7.52,
+        "dd_r": 8.86
+      },
+      "train_60pct": {
+        "n_trades": 101,
+        "wr": 50.5,
+        "pf": 0.917,
+        "exp_r": -0.043,
+        "tot_r": -4.31,
+        "dd_r": 8.86
+      },
+      "oos_40pct": {
+        "n_trades": 67,
+        "wr": 50.7,
+        "pf": 1.367,
+        "exp_r": 0.176,
+        "tot_r": 11.82,
+        "dd_r": 5.85
+      }
+    },
+    "SPY": {
+      "ticker": "SPY",
+      "yf_symbol": "SPY",
+      "bars_5m": 4614,
+      "best_params": {
+        "vp_lookback": 144,
+        "hvn_pct": 80,
+        "imb_ratio": 2.8,
+        "use_ema_filter": false,
+        "abs_vol_mult": 1.25,
+        "wick_min": 0.42,
+        "rr_tp2": 2.0,
+        "sl_atr": 0.25
+      },
+      "all": {
+        "n_trades": 152,
+        "wr": 48.7,
+        "pf": 1.168,
+        "exp_r": 0.089,
+        "tot_r": 13.45,
+        "dd_r": 14.13
+      },
+      "train_60pct": {
+        "n_trades": 101,
+        "wr": 44.6,
+        "pf": 0.957,
+        "exp_r": -0.025,
+        "tot_r": -2.48,
+        "dd_r": 14.13
+      },
+      "oos_40pct": {
+        "n_trades": 51,
+        "wr": 56.9,
+        "pf": 1.697,
+        "exp_r": 0.313,
+        "tot_r": 15.94,
+        "dd_r": 5.04
+      }
+    },
+    "SPX": {
+      "ticker": "SPX",
+      "yf_symbol": "^GSPC",
+      "bars_5m": 4612,
+      "best_params": {
+        "vp_lookback": 60,
+        "hvn_pct": 72,
+        "imb_ratio": 2.2,
+        "use_ema_filter": true,
+        "abs_vol_mult": 1.85,
+        "wick_min": 0.32,
+        "rr_tp2": 3.2,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 99,
+        "wr": 49.5,
+        "pf": 1.08,
+        "exp_r": 0.041,
+        "tot_r": 4.07,
+        "dd_r": 15.59
+      },
+      "train_60pct": {
+        "n_trades": 60,
+        "wr": 45.0,
+        "pf": 0.78,
+        "exp_r": -0.122,
+        "tot_r": -7.33,
+        "dd_r": 15.59
+      },
+      "oos_40pct": {
+        "n_trades": 39,
+        "wr": 56.4,
+        "pf": 1.645,
+        "exp_r": 0.292,
+        "tot_r": 11.4,
+        "dd_r": 5.81
+      }
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "yf_symbol": "NVDA",
+      "bars_5m": 4610,
+      "best_params": {
+        "vp_lookback": 60,
+        "hvn_pct": 80,
+        "imb_ratio": 2.8,
+        "use_ema_filter": true,
+        "abs_vol_mult": 1.55,
+        "wick_min": 0.32,
+        "rr_tp2": 2.0,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 102,
+        "wr": 48.0,
+        "pf": 1.105,
+        "exp_r": 0.054,
+        "tot_r": 5.54,
+        "dd_r": 10.46
+      },
+      "train_60pct": {
+        "n_trades": 62,
+        "wr": 45.2,
+        "pf": 1.05,
+        "exp_r": 0.028,
+        "tot_r": 1.75,
+        "dd_r": 10.46
+      },
+      "oos_40pct": {
+        "n_trades": 40,
+        "wr": 52.5,
+        "pf": 1.215,
+        "exp_r": 0.095,
+        "tot_r": 3.79,
+        "dd_r": 5.2
+      }
+    },
+    "GLD": {
+      "ticker": "GLD",
+      "yf_symbol": "GLD",
+      "bars_5m": 4625,
+      "best_params": {
+        "vp_lookback": 60,
+        "hvn_pct": 80,
+        "imb_ratio": 2.2,
+        "use_ema_filter": true,
+        "abs_vol_mult": 1.25,
+        "wick_min": 0.32,
+        "rr_tp2": 2.0,
+        "sl_atr": 0.4
+      },
+      "all": {
+        "n_trades": 139,
+        "wr": 50.4,
+        "pf": 1.152,
+        "exp_r": 0.077,
+        "tot_r": 10.69,
+        "dd_r": 11.38
+      },
+      "train_60pct": {
+        "n_trades": 85,
+        "wr": 48.2,
+        "pf": 1.047,
+        "exp_r": 0.024,
+        "tot_r": 2.06,
+        "dd_r": 11.38
+      },
+      "oos_40pct": {
+        "n_trades": 54,
+        "wr": 53.7,
+        "pf": 1.332,
+        "exp_r": 0.16,
+        "tot_r": 8.63,
+        "dd_r": 7.76
+      }
+    }
+  }
+}
